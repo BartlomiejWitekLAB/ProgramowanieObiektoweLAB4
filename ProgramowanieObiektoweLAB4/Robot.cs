@@ -16,7 +16,7 @@
 
             string poprawnaNazwa = nazwa.Trim();
 
-            if(poprawnaNazwa.Length > 2) {
+            if(poprawnaNazwa.Length < 2) {
                 throw new ArgumentException(
                     "Nazwa musi mieć co najmniej 2 znaki",
                     nameof(nazwa));
@@ -53,5 +53,36 @@
         {
             Console.WriteLine($"{Nazwa}\tEnergia: {Energia} \t Akcje: {LiczbaAkcji}");
         }
+
+
+        protected bool SprobujWykonacAkcje(int koszt)
+        {
+            if(koszt <= 0)
+            {
+                throw new ArgumentOutOfRangeException(
+                    nameof(koszt),
+                    "Koszt akcji musi być większy od zera!");
+            }
+            if (Energia < koszt)
+            {
+                return false;
+            }
+
+            Energia -= koszt;
+            LiczbaAkcji++;
+            return true;
+        }
+
+        public virtual void WykonajAkcje()
+        {
+            if (SprobujWykonacAkcje(10))
+            {
+                Console.WriteLine($"{Nazwa} : wykonano kontrolę terenu.");
+
+            }
+            else { Console.WriteLine($"{Nazwa}: za mało energii na kontrolę terenu"); 
+            }
+
+
     }
 }
