@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Przykład/">
+    <File Path="ProgramowanieObiektoweLAB4/Program.cs" />
+    <File Path="ProgramowanieObiektoweLAB4/Projektor.cs" />
+    <File Path="ProgramowanieObiektoweLAB4/Urzadzenie.cs" />
+  </Folder>
+  <Folder Name="/Zadanie 1/">
+    <File Path="ProgramowanieObiektoweLAB4/Robot.cs" />
+    <File Path="ProgramowanieObiektoweLAB4/RobotGasniczy.cs" />
+    <File Path="ProgramowanieObiektoweLAB4/RobotPoszukiwawczy.cs" />
+    <File Path="ProgramowanieObiektoweLAB4/RobotTransportowy.cs" />
+    <File Path="ProgramowanieObiektoweLAB4/Run.cs" />
+  </Folder>
+  <Project Path="ProgramowanieObiektoweLAB4/ProgramowanieObiektoweLAB4.csproj" />
+</Solution>
